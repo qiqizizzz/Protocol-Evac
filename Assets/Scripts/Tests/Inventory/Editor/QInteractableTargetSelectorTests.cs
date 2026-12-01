@@ -10,10 +10,14 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Text.RegularExpressions;
+using Framework.Character.Runtime.Core.View.Config;
+using Framework.Character.Runtime.Damage;
 using Framework.QTower.Common.Defines;
 using Framework.QTower.Event;
 using Framework.QTower.MVVM.View;
 using Framework.QTower.MVVM.View.Interfaces;
+using Module.ShootingPlayer.Config;
+using Module.ShootingPlayer.Core;
 using Module.Inventory.Core.Config.Loot;
 using Module.Inventory.Interaction;
 using Module.Inventory.Presentation;
@@ -88,6 +92,73 @@ namespace Tests.Inventory
             SetStaticField(typeof(GroundPilePresenter), "m_instance", null);
             m_kit.Dispose();
         }
+
+        #region 玩家交互解析
+        [Test]
+        public void TryResolveInteractionQuery_WithOnlyShootingPlayer_UsesCameraFacingChestOrigin()
+        {
+            Vector3 playerPosition = new Vector3(2f, 0f, -3f);
+            int environmentLayer = 7;
+            ShootingPlayerSettingsSO settings = null;
+            CharacterViewConfigSO viewConfig = null;
+            UIInventoryHotkey hotkey = null;
+
+            try
+            {
+                GameObject playerObject = CreateGateObject("gate_shooting_player");
+                playerObject.transform.SetPositionAndRotation(playerPosition, Quaternion.identity);
+                ShootingPlayerController controller = playerObject.AddComponent<ShootingPlayerController>();
+
+                CharacterDamageReceiver receiver = playerObject.GetComponent<CharacterDamageReceiver>();
+                Assert.IsNotNull(receiver, "射击玩家根节点必须带通用受击接收器");
+
+                GameObject cameraObject = CreateGateObject("gate_shooting_player_camera");
+                cameraObject.transform.SetParent(playerObject.transform, false);
+                cameraObject.transform.localRotation = Quaternion.Euler(25f, 60f, 0f);
+                Camera playerCamera = cameraObject.AddComponent<Camera>();
+
+                viewConfig = ScriptableObject.CreateInstance<CharacterViewConfigSO>();
+                SetField(viewConfig, "EnvironmentLayerMaskValue", (LayerMask)(1 << environmentLayer));
+
+                settings = ScriptableObject.CreateInstance<ShootingPlayerSettingsSO>();
+                SetField(settings, "ViewConfigValue", viewConfig);
+                SetField(controller, "Settings", settings);
+                SetField(controller, "m_playerCamera", playerCamera);
+
+                hotkey = CreateGateObject("gate_inventory_hotkey_shooter").AddComponent<UIInventoryHotkey>();
+                InvokePrivate(hotkey, "Awake");
+
+                MethodInfo resolveMethod = typeof(UIInventoryHotkey).GetMethod(
+                    "TryResolveInteractionQuery", BindingFlags.Instance | BindingFlags.NonPublic);
+                Assert.IsNotNull(resolveMethod,
+                    "快捷键宿主缺少统一的玩家交互查询解析入口, 女持枪角色无法提供搜刮原点");
+
+                object[] arguments = { Vector3.zero, Vector3.zero, default(LayerMask) };
+                bool resolved = (bool)resolveMethod.Invoke(hotkey, arguments);
+                Vector3 expectedForward = new Vector3(
+                    Mathf.Sin(60f * Mathf.Deg2Rad), 0f, Mathf.Cos(60f * Mathf.Deg2Rad));
+
+                Assert.IsTrue(resolved, "场景只启用女持枪角色时也必须能解析搜刮交互");
+                Assert.Less(Vector3.Distance((Vector3)arguments[0], playerPosition + Vector3.up * 1.2f), 0.0001f,
+                    "交互原点必须取女持枪角色胸口高度");
+                Assert.Less(Vector3.Distance((Vector3)arguments[1], expectedForward), 0.0001f,
+                    "交互朝向必须取相机压平后的水平前方");
+                Assert.AreEqual(1 << environmentLayer, ((LayerMask)arguments[2]).value,
+                    "遮挡层必须来自当前角色视角配置");
+            }
+            finally
+            {
+                if (hotkey != null)
+                    InvokePrivate(hotkey, "OnDestroy");
+
+                if (settings != null)
+                    UnityEngine.Object.DestroyImmediate(settings);
+
+                if (viewConfig != null)
+                    UnityEngine.Object.DestroyImmediate(viewConfig);
+            }
+        }
+        #endregion
 
         #region 最近目标选择
         [Test]
@@ -328,7 +399,7 @@ namespace Tests.Inventory
                 hotkey = CreateGateObject("gate_inventory_hotkey").AddComponent<UIInventoryHotkey>();
                 InvokePrivate(hotkey, "Awake");
 
-                SetField(hotkey, "m_playerController", player);
+                SetField(hotkey, "m_playerReceiver", player.GetComponent<CharacterDamageReceiver>());
                 SetField(hotkey, "m_lootInteraction", new LootBoxInteraction(() => true));
                 SetPanelOpenSource(hotkey, "Interact");
                 SetField(presenter, "m_pileModel", new GroundPileModel());

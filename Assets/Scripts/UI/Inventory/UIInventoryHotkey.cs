@@ -10,9 +10,10 @@ using Cysharp.Threading.Tasks;
 using Framework.QTower.Common.Defines;
 using Framework.QTower.Event;
 using Framework.QTower.MVVM.View;
+using Framework.Character.Runtime.Damage;
+using Framework.Character.Runtime.Interaction;
 using Module.Inventory.Interaction;
 using Module.Inventory.Presentation;
-using Module.ChaisakiPlayer.Core;
 using Module.ShootingPlayer.Input;
 using UI.Inventory.View;
 using UnityEngine;
@@ -53,8 +54,10 @@ namespace UI.Inventory
         private LootBoxInteraction m_lootInteraction;
         private LootBoxHighlightController m_lootHighlight;
         private GroundDropInteraction m_dropInteraction;
-        private PlayerController m_playerController;
+        private CharacterDamageReceiver m_playerReceiver;
+        private ICharacterInteractionQuery m_playerInteractionQuery;
         private bool m_hasReportedMissingPlayer;
+        private bool m_hasReportedMissingInteractionQuery;
         private bool m_hasLootFocus;
         private PanelOpenSource m_panelOpenSource;
         private float m_nextLootHighlightScanTime;
@@ -102,14 +105,13 @@ namespace UI.Inventory
                 return;
             }
 
-            if (!TryResolvePlayer(out PlayerController player))
+            if (!TryResolveInteractionQuery(out Vector3 origin, out Vector3 forward, out LayerMask obstacleMask))
             {
                 m_lootHighlight.HideAll();
                 SetLootFocus(null);
                 return;
             }
 
-            player.ResolveInteractionQuery(out Vector3 origin, out Vector3 forward, out LayerMask obstacleMask);
             LootBoxController focused =
                 m_lootHighlight.Refresh(origin, forward, LootBoxQuery, obstacleMask, LootBoxHighlightDistance);
             SetLootFocus(focused);
@@ -166,7 +168,7 @@ namespace UI.Inventory
             if (!m_instance.TryResolvePlayerPosition(out Vector3 playerPos)) return false;
 
             // 统一往前推一段再落地, 关掉面板后转身就能看到自己丢的东西
-            Vector3 origin = playerPos + ResolveDropForward(m_instance.m_playerController.transform) *
+            Vector3 origin = playerPos + ResolveDropForward(m_instance.m_playerReceiver.transform) *
                 DROP_FORWARD_DISTANCE;
 
             m_instance.m_dropInteraction ??= new GroundDropInteraction();
@@ -227,9 +229,7 @@ namespace UI.Inventory
         // 响应通用交互快捷键, 原点用玩家胸口, 朝向用相机水平前方
         private void OnInteract(InputAction.CallbackContext context)
         {
-            if (!TryResolvePlayer(out PlayerController player)) return;
-
-            player.ResolveInteractionQuery(out Vector3 origin, out Vector3 forward, out LayerMask obstacleMask);
+            if (!TryResolveInteractionQuery(out Vector3 origin, out Vector3 forward, out LayerMask obstacleMask)) return;
 
             if (m_lootInteraction.TryInteract(origin, forward, LootBoxQuery, obstacleMask))
                 m_panelOpenSource = PanelOpenSource.Interact;
@@ -247,9 +247,8 @@ namespace UI.Inventory
                 return;
             }
 
-            if (!TryResolvePlayer(out PlayerController player)) return;
+            if (!TryResolvePlayerPosition(out Vector3 origin)) return;
 
-            Vector3 origin = player.transform.position;
             GroundPilePresenter.ReportNearby(origin);
             if (m_lootInteraction.TryInteractGroundPile(origin))
                 m_panelOpenSource = PanelOpenSource.GroundPile;
@@ -291,42 +290,89 @@ namespace UI.Inventory
             root.Windows.Hide<UIEquipmentPanel>();
         }
 
-        // 缓存玩家变换, 换射击玩家后只改这一处来源
+        // 缓存当前玩家受击接收器, 交互原点与丢弃落点共用同一角色根节点
         private bool TryResolvePlayerPosition(out Vector3 position)
         {
-            if (!TryResolvePlayer(out PlayerController player))
+            if (!TryResolvePlayerReceiver(out CharacterDamageReceiver receiver))
             {
                 position = default;
                 return false;
             }
 
-            position = player.transform.position;
+            position = receiver.transform.position;
             return true;
         }
 
-        // 缓存玩家控制器, 交互原点、相机朝向与丢弃方向都从同一实例取
-        private bool TryResolvePlayer(out PlayerController player)
+        // 通过通用角色接口解析搜刮原点, 兼容千咲与女持枪两套玩家控制器
+        private bool TryResolveInteractionQuery(
+            out Vector3 origin,
+            out Vector3 forward,
+            out LayerMask obstacleMask)
         {
-            if (m_playerController != null)
+            if (!TryResolvePlayerReceiver(out CharacterDamageReceiver receiver))
             {
-                player = m_playerController;
+                origin = default;
+                forward = default;
+                obstacleMask = default;
+                return false;
+            }
+
+            if (m_playerInteractionQuery == null &&
+                !receiver.TryGetComponent(out m_playerInteractionQuery))
+            {
+                origin = default;
+                forward = default;
+                obstacleMask = default;
+
+                if (!m_hasReportedMissingInteractionQuery)
+                {
+                    m_hasReportedMissingInteractionQuery = true;
+                    QLog.Error("场景内找到的角色未实现交互查询, 搜刮交互无法定位原点");
+                }
+
+                return false;
+            }
+
+            m_playerInteractionQuery.ResolveInteractionQuery(out origin, out forward, out obstacleMask);
+            return true;
+        }
+
+        // 查找场景内实现交互查询的角色, 避免把其他带受击接收器的对象误当玩家
+        private bool TryResolvePlayerReceiver(out CharacterDamageReceiver receiver)
+        {
+            if (m_playerReceiver != null)
+            {
+                receiver = m_playerReceiver;
                 return true;
             }
 
-            m_playerController = Object.FindObjectOfType<PlayerController>();
-            if (m_playerController != null)
+            m_playerInteractionQuery = null;
+            CharacterDamageReceiver[] receivers = Object.FindObjectsOfType<CharacterDamageReceiver>();
+            for (int i = 0; i < receivers.Length; i++)
             {
-                player = m_playerController;
+                if (!receivers[i].TryGetComponent(out ICharacterInteractionQuery query)) continue;
+
+                m_playerReceiver = receivers[i];
+                m_playerInteractionQuery = query;
+                receiver = m_playerReceiver;
                 return true;
             }
 
-            if (!m_hasReportedMissingPlayer)
+            if (receivers.Length == 0)
             {
-                m_hasReportedMissingPlayer = true;
-                QLog.Error("场景内找不到玩家, 搜刮交互无法定位原点");
+                if (!m_hasReportedMissingPlayer)
+                {
+                    m_hasReportedMissingPlayer = true;
+                    QLog.Error("场景内找不到玩家, 搜刮交互无法定位原点");
+                }
+            }
+            else if (!m_hasReportedMissingInteractionQuery)
+            {
+                m_hasReportedMissingInteractionQuery = true;
+                QLog.Error("场景内找到的角色未实现交互查询, 搜刮交互无法定位原点");
             }
 
-            player = null;
+            receiver = null;
             return false;
         }
 

@@ -14,6 +14,7 @@ using Framework.Character.Runtime.Config;
 using Module.ChaisakiPlayer.Context;
 using Framework.Character.Runtime.Damage;
 using Framework.Character.Runtime.Core.View;
+using Framework.Character.Runtime.Interaction;
 using Module.ChaisakiPlayer.HFSM.Config.Air;
 using Module.ChaisakiPlayer.HFSM.Config.Move;
 using Module.ChaisakiPlayer.HFSM;
@@ -38,7 +39,7 @@ using PlayerAnimResolver = Framework.Character.Animation.CharacterAnimResolver<M
 namespace Module.ChaisakiPlayer.Core
 {
     [RequireComponent(typeof(CharacterDamageReceiver))]
-    public class PlayerController : MonoBehaviour
+    public class PlayerController : MonoBehaviour, ICharacterInteractionQuery
     {
         #region 路径
         private const string VIEW_ROOT_PATH = "ViewRoot";
