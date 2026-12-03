@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 6452403899923483653}
   - component: {fileID: 4818283795932549237}
   m_Layer: 5
-  m_Name: TopLeft
+  m_Name: Img_HitTopLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -104,7 +104,7 @@ GameObject:
   - component: {fileID: 6552599680750526503}
   - component: {fileID: 1420276024574755510}
   m_Layer: 5
-  m_Name: Label_N
+  m_Name: Txt_Cardinal_N
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -167,7 +167,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -180,7 +180,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -254,7 +254,7 @@ GameObject:
   - component: {fileID: 4799720505856056649}
   - component: {fileID: 806245551512911836}
   m_Layer: 5
-  m_Name: MinorTick_26
+  m_Name: Img_MinorTick_26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -345,8 +345,6 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 6004412783711838721}
-  - {fileID: 4759724955339414097}
   - {fileID: 8528802005067782575}
   - {fileID: 1495234927563645603}
   - {fileID: 3307754154378228041}
@@ -372,7 +370,7 @@ GameObject:
   m_Component:
   - component: {fileID: 697181910070692347}
   m_Layer: 5
-  m_Name: BottomLeft
+  m_Name: Panel_Status
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -390,7 +388,6 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 6606497338956934284}
   - {fileID: 5900212540984973822}
   - {fileID: 4728728670568401723}
   - {fileID: 903788723479878049}
@@ -404,6 +401,81 @@ RectTransform:
   m_AnchoredPosition: {x: 34, y: 30}
   m_SizeDelta: {x: 382, y: 132}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &404224221124036173
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9187088408637066628}
+  - component: {fileID: 1850064168449103257}
+  - component: {fileID: 2535297756525384172}
+  m_Layer: 5
+  m_Name: Img_HealthBackground
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &9187088408637066628
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 404224221124036173}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6418058885873213916}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -14, y: -12}
+  m_SizeDelta: {x: 368, y: 72}
+  m_Pivot: {x: 0, y: 0}
+--- !u!222 &1850064168449103257
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 404224221124036173}
+  m_CullTransparentMesh: 1
+--- !u!114 &2535297756525384172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 404224221124036173}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.055, g: 0.07, b: 0.07, a: 0.8}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 02b63dd0e370e5442b06fb2167d8f8a4, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &451364838553112004
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,7 +489,7 @@ GameObject:
   - component: {fileID: 4418629447370931767}
   - component: {fileID: 1616687422251274626}
   m_Layer: 5
-  m_Name: TopRight
+  m_Name: Img_HitTopRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -508,7 +580,7 @@ GameObject:
   - component: {fileID: 1278945671847443162}
   - component: {fileID: 4397317649233452958}
   m_Layer: 5
-  m_Name: MapSector
+  m_Name: Txt_MapSector
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -571,7 +643,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -584,7 +656,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -659,7 +731,7 @@ GameObject:
   - component: {fileID: 495350731368650160}
   - component: {fileID: 7759598120092559825}
   m_Layer: 5
-  m_Name: Text
+  m_Name: Txt_Interaction
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -809,7 +881,7 @@ GameObject:
   - component: {fileID: 7224997549433217852}
   - component: {fileID: 1452381692888887487}
   m_Layer: 5
-  m_Name: Minimap
+  m_Name: Img_Minimap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -882,7 +954,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6418058885873213916}
   m_Layer: 5
-  m_Name: HealthRow
+  m_Name: Panel_Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -900,14 +972,15 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 9187088408637066628}
   - {fileID: 1106058446394187709}
   - {fileID: 8467904536722517974}
   m_Father: {fileID: 697181910070692347}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 16, y: 51}
-  m_SizeDelta: {x: 346, y: 48}
+  m_AnchoredPosition: {x: 22, y: 53}
+  m_SizeDelta: {x: 340, y: 48}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &832205908017497001
 GameObject:
@@ -922,7 +995,7 @@ GameObject:
   - component: {fileID: 6819767507201031310}
   - component: {fileID: 1956303905270300524}
   m_Layer: 5
-  m_Name: StanceValue
+  m_Name: Txt_Stance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -944,7 +1017,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -2}
+  m_AnchoredPosition: {x: -12, y: -3}
   m_SizeDelta: {x: 112, y: 16}
   m_Pivot: {x: 1, y: 1}
 --- !u!222 &6399856834291534682
@@ -985,7 +1058,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4282232044
   m_fontColor: {r: 0.9254902, g: 0.6745098, b: 0.23921569, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -998,7 +1071,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1072,7 +1145,7 @@ GameObject:
   - component: {fileID: 2692504261292155040}
   - component: {fileID: 6223872219696940259}
   m_Layer: 5
-  m_Name: MajorTick_24
+  m_Name: Img_MajorTick_24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1147,7 +1220,7 @@ GameObject:
   - component: {fileID: 4711626721442740202}
   - component: {fileID: 8587439093978233315}
   m_Layer: 5
-  m_Name: MajorTick_15
+  m_Name: Img_MajorTick_15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1210,81 +1283,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &1240904998741493731
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 4759724955339414097}
-  - component: {fileID: 2510867405945372285}
-  - component: {fileID: 7809116420563862026}
-  m_Layer: 5
-  m_Name: BottomScreenWash
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &4759724955339414097
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1240904998741493731}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2041063905785028379}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 228}
-  m_Pivot: {x: 0.5, y: 0}
---- !u!222 &2510867405945372285
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1240904998741493731}
-  m_CullTransparentMesh: 1
---- !u!114 &7809116420563862026
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1240904998741493731}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.011764706, g: 0.019607844, b: 0.015686275, a: 0.32156864}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1246423155325969001
 GameObject:
   m_ObjectHideFlags: 0
@@ -1297,7 +1295,7 @@ GameObject:
   - component: {fileID: 7403894329730271742}
   - component: {fileID: 9178542401512862881}
   m_Layer: 5
-  m_Name: MajorTick_18
+  m_Name: Img_MajorTick_18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1373,7 +1371,7 @@ GameObject:
   - component: {fileID: 830458501590561521}
   - component: {fileID: 4964075893076869598}
   m_Layer: 5
-  m_Name: Label_W
+  m_Name: Txt_Cardinal_W
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1436,7 +1434,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1449,7 +1447,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1524,7 +1522,7 @@ GameObject:
   - component: {fileID: 947186098653219695}
   - component: {fileID: 5470352956703465972}
   m_Layer: 5
-  m_Name: Label_E
+  m_Name: Txt_Cardinal_E
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1587,7 +1585,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1600,7 +1598,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1674,7 +1672,7 @@ GameObject:
   - component: {fileID: 8531629358536556650}
   - component: {fileID: 5765607282423160019}
   m_Layer: 5
-  m_Name: Left
+  m_Name: Img_DamageLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1749,7 +1747,7 @@ GameObject:
   - component: {fileID: 5531145609145782558}
   - component: {fileID: 7486927394250892157}
   m_Layer: 5
-  m_Name: MinorTick_11
+  m_Name: Img_MinorTick_11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1824,7 +1822,7 @@ GameObject:
   - component: {fileID: 6222681270569452912}
   - component: {fileID: 7088994767353532529}
   m_Layer: 5
-  m_Name: MapBackdrop
+  m_Name: Img_MapBackdrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1887,81 +1885,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &1868111842509241694
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6606497338956934284}
-  - component: {fileID: 5037896656829738495}
-  - component: {fileID: 7604010645359738324}
-  m_Layer: 5
-  m_Name: PanelWash
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &6606497338956934284
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1868111842509241694}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 697181910070692347}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 6}
-  m_SizeDelta: {x: 360, y: 112}
-  m_Pivot: {x: 0, y: 0}
---- !u!222 &5037896656829738495
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1868111842509241694}
-  m_CullTransparentMesh: 1
---- !u!114 &7604010645359738324
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1868111842509241694}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.015686275, g: 0.023529412, b: 0.019607844, a: 0.22745098}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1874038237019380023
 GameObject:
   m_ObjectHideFlags: 0
@@ -1974,7 +1897,7 @@ GameObject:
   - component: {fileID: 805284466590913031}
   - component: {fileID: 9047272198736502661}
   m_Layer: 5
-  m_Name: CenterGuide
+  m_Name: Img_CompassCenter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2050,7 +1973,7 @@ GameObject:
   - component: {fileID: 6613289517604077596}
   - component: {fileID: 1724699550990378633}
   m_Layer: 5
-  m_Name: WeaponName
+  m_Name: Txt_WeaponName
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2113,7 +2036,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2126,7 +2049,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -2201,7 +2124,7 @@ GameObject:
   - component: {fileID: 6140021516333311921}
   - component: {fileID: 8370718777181217037}
   m_Layer: 5
-  m_Name: Left
+  m_Name: Img_CrosshairLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2289,7 +2212,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8564736327089316552}
   m_Layer: 5
-  m_Name: InteractionHint
+  m_Name: Panel_InteractionHint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2327,7 +2250,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3307754154378228041}
   m_Layer: 5
-  m_Name: Crosshair
+  m_Name: Panel_Crosshair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2371,7 +2294,7 @@ GameObject:
   - component: {fileID: 202658495437213884}
   - component: {fileID: 2655038259346547923}
   m_Layer: 5
-  m_Name: Top
+  m_Name: Img_CrosshairTop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2461,7 +2384,7 @@ GameObject:
   - component: {fileID: 8412759608776752844}
   - component: {fileID: 2274381901122700446}
   m_Layer: 5
-  m_Name: MapInfoAccent
+  m_Name: Img_MapInfoAccent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2534,7 +2457,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4609486888013003590}
   m_Layer: 5
-  m_Name: StaminaBar
+  m_Name: Panel_StaminaBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2559,7 +2482,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 340, y: 4}
+  m_SizeDelta: {x: 340, y: 10}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &2605631106768836885
 GameObject:
@@ -2574,7 +2497,7 @@ GameObject:
   - component: {fileID: 7140034413738420577}
   - component: {fileID: 5621551510448682549}
   m_Layer: 5
-  m_Name: North
+  m_Name: Txt_North
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2637,7 +2560,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4282232044
   m_fontColor: {r: 0.9254902, g: 0.6745098, b: 0.23921569, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2650,7 +2573,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -2725,7 +2648,7 @@ GameObject:
   - component: {fileID: 2106621318454454613}
   - component: {fileID: 1364182666837234024}
   m_Layer: 5
-  m_Name: Bottom
+  m_Name: Img_CrosshairBottom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2815,7 +2738,7 @@ GameObject:
   - component: {fileID: 7589187106047079881}
   - component: {fileID: 6924232249276189545}
   m_Layer: 5
-  m_Name: MinorTick_14
+  m_Name: Img_MinorTick_14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2890,7 +2813,7 @@ GameObject:
   - component: {fileID: 1189571534126093690}
   - component: {fileID: 3407182905832866792}
   m_Layer: 5
-  m_Name: MinorTick_25
+  m_Name: Img_MinorTick_25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2965,7 +2888,7 @@ GameObject:
   - component: {fileID: 5822494734821995357}
   - component: {fileID: 8534935052802275813}
   m_Layer: 5
-  m_Name: MajorTick_06
+  m_Name: Img_MajorTick_06
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3028,81 +2951,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &3017887119671235771
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6004412783711838721}
-  - component: {fileID: 1563442962417330134}
-  - component: {fileID: 994114064885236651}
-  m_Layer: 5
-  m_Name: TopScreenWash
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &6004412783711838721
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3017887119671235771}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2041063905785028379}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 92}
-  m_Pivot: {x: 0.5, y: 1}
---- !u!222 &1563442962417330134
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3017887119671235771}
-  m_CullTransparentMesh: 1
---- !u!114 &994114064885236651
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3017887119671235771}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.015686275, g: 0.023529412, b: 0.019607844, a: 0.16470589}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &3024796968440372384
 GameObject:
   m_ObjectHideFlags: 0
@@ -3113,7 +2961,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5225265415918071917}
   m_Layer: 5
-  m_Name: BottomRight
+  m_Name: Panel_Weapon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3131,7 +2979,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 4598166205530883329}
+  - {fileID: 3530994299050573414}
   - {fileID: 608701651212174894}
   - {fileID: 952646336222505159}
   - {fileID: 5931798634251937325}
@@ -3158,7 +3006,7 @@ GameObject:
   - component: {fileID: 7247601395312192273}
   - component: {fileID: 1743804972562467736}
   m_Layer: 5
-  m_Name: MinorTick_22
+  m_Name: Img_MinorTick_22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3231,7 +3079,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4863342558428248179}
   m_Layer: 5
-  m_Name: HealthBar
+  m_Name: Panel_HealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3255,8 +3103,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 16, y: 43}
-  m_SizeDelta: {x: 346, y: 5}
+  m_AnchoredPosition: {x: 22, y: 43}
+  m_SizeDelta: {x: 340, y: 18}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &3521798020842835662
 GameObject:
@@ -3271,7 +3119,7 @@ GameObject:
   - component: {fileID: 6329971492882925310}
   - component: {fileID: 3747313722116811371}
   m_Layer: 5
-  m_Name: BottomLeft
+  m_Name: Img_HitBottomLeft
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3362,7 +3210,7 @@ GameObject:
   - component: {fileID: 8942893213985699514}
   - component: {fileID: 8392272088168547587}
   m_Layer: 5
-  m_Name: StaminaLabel
+  m_Name: Txt_StaminaLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3384,8 +3232,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 13}
-  m_SizeDelta: {x: 120, y: 12}
+  m_AnchoredPosition: {x: 0, y: 14}
+  m_SizeDelta: {x: 140, y: 12}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &4837582445332238517
 CanvasRenderer:
@@ -3425,7 +3273,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3438,7 +3286,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -3512,7 +3360,7 @@ GameObject:
   - component: {fileID: 7593896331923989300}
   - component: {fileID: 4913517578166749304}
   m_Layer: 5
-  m_Name: MajorTick_21
+  m_Name: Img_MajorTick_21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3587,7 +3435,7 @@ GameObject:
   - component: {fileID: 4958914687024549476}
   - component: {fileID: 1184669018010712745}
   m_Layer: 5
-  m_Name: MinorTick_20
+  m_Name: Img_MinorTick_20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3662,7 +3510,7 @@ GameObject:
   - component: {fileID: 3051500918084569723}
   - component: {fileID: 8858885139393465949}
   m_Layer: 5
-  m_Name: Background
+  m_Name: Img_InteractionBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3737,7 +3585,7 @@ GameObject:
   - component: {fileID: 747633390037608629}
   - component: {fileID: 2402739469383045449}
   m_Layer: 5
-  m_Name: MajorTick_09
+  m_Name: Img_MajorTick_09
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3810,7 +3658,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5650717086038788095}
   m_Layer: 5
-  m_Name: TickTrack
+  m_Name: Panel_CompassTicks
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3880,7 +3728,7 @@ GameObject:
   - component: {fileID: 757555405360119986}
   - component: {fileID: 1874437327841070185}
   m_Layer: 5
-  m_Name: MinorTick_10
+  m_Name: Img_MinorTick_10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3955,7 +3803,7 @@ GameObject:
   - component: {fileID: 7298317644059023368}
   - component: {fileID: 6306895580331966623}
   m_Layer: 5
-  m_Name: Track
+  m_Name: Img_StaminaFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4001,14 +3849,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.05490196, g: 0.06666667, b: 0.05882353, a: 0.627451}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.82}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: 5b3584827f0bc6f42b9c20cab2abec91, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4030,7 +3878,7 @@ GameObject:
   - component: {fileID: 4664013929531621409}
   - component: {fileID: 105224002488900544}
   m_Layer: 5
-  m_Name: MinorTick_19
+  m_Name: Img_MinorTick_19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4106,7 +3954,7 @@ GameObject:
   - component: {fileID: 2341470144992311733}
   - component: {fileID: 7183867307757493775}
   m_Layer: 5
-  m_Name: HealthValue
+  m_Name: Txt_Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4129,7 +3977,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 178, y: 48}
+  m_SizeDelta: {x: 176, y: 48}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &8312678936995041103
 CanvasRenderer:
@@ -4169,7 +4017,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4182,7 +4030,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4257,7 +4105,7 @@ GameObject:
   - component: {fileID: 1304764050281275093}
   - component: {fileID: 3182552158814547866}
   m_Layer: 5
-  m_Name: Right
+  m_Name: Img_CrosshairRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4347,7 +4195,7 @@ GameObject:
   - component: {fileID: 3339456187162159776}
   - component: {fileID: 2197261802227878752}
   m_Layer: 5
-  m_Name: Rule
+  m_Name: Img_WeaponAccent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4422,7 +4270,7 @@ GameObject:
   - component: {fileID: 1446242479019899760}
   - component: {fileID: 7477102659741053406}
   m_Layer: 5
-  m_Name: HeadingMarker
+  m_Name: Img_HeadingMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4497,7 +4345,7 @@ GameObject:
   - component: {fileID: 7822604528000315687}
   - component: {fileID: 7291636236256902409}
   m_Layer: 5
-  m_Name: MinorTick_08
+  m_Name: Img_MinorTick_08
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4573,7 +4421,7 @@ GameObject:
   - component: {fileID: 4734614495050175013}
   - component: {fileID: 2945939309927309828}
   m_Layer: 5
-  m_Name: CenterDot
+  m_Name: Img_CrosshairCenter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4663,7 +4511,7 @@ GameObject:
   - component: {fileID: 7300584776916959916}
   - component: {fileID: 3404261904083975956}
   m_Layer: 5
-  m_Name: Fill
+  m_Name: Img_StaminaFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4686,7 +4534,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -10, y: -6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7300584776916959916
 CanvasRenderer:
@@ -4709,14 +4557,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.49803922, g: 0.5803922, b: 0.4745098, a: 0.8627451}
+  m_Color: {r: 0.78, g: 0.96, b: 0.92, a: 0.88}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: b421579b34c858c4894c66b71e816116, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4738,7 +4586,7 @@ GameObject:
   - component: {fileID: 3052944427168501175}
   - component: {fileID: 6914676815599878130}
   m_Layer: 5
-  m_Name: MinorTick_16
+  m_Name: Img_MinorTick_16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4814,7 +4662,7 @@ GameObject:
   - component: {fileID: 8520613303166943570}
   - component: {fileID: 1973034512445270571}
   m_Layer: 5
-  m_Name: AmmoLabel
+  m_Name: Txt_ReserveLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4877,7 +4725,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4890,7 +4738,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4964,7 +4812,7 @@ GameObject:
   - component: {fileID: 1482817193252537387}
   - component: {fileID: 7061505539692767209}
   m_Layer: 5
-  m_Name: CenterHalo
+  m_Name: Img_CrosshairHalo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5040,7 +4888,7 @@ GameObject:
   - component: {fileID: 4047444643874930778}
   - component: {fileID: 8631816190089115400}
   m_Layer: 5
-  m_Name: Label_NE
+  m_Name: Txt_Cardinal_NE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5103,7 +4951,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5116,7 +4964,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5188,7 +5036,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1495234927563645603}
   m_Layer: 5
-  m_Name: TopLeft
+  m_Name: Panel_Minimap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5227,7 +5075,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5430616109065769172}
   m_Layer: 5
-  m_Name: MapInfoBar
+  m_Name: Panel_MapInfo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5267,7 +5115,7 @@ GameObject:
   - component: {fileID: 4019201289021527353}
   - component: {fileID: 7413608848781937053}
   m_Layer: 5
-  m_Name: HitMarker
+  m_Name: Panel_HitMarker
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5320,7 +5168,7 @@ GameObject:
   - component: {fileID: 4547185996392437401}
   - component: {fileID: 2784638030703599307}
   m_Layer: 5
-  m_Name: MinorTick_04
+  m_Name: Img_MinorTick_04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5395,7 +5243,7 @@ GameObject:
   - component: {fileID: 5825460119205737619}
   - component: {fileID: 7018182921602879185}
   m_Layer: 5
-  m_Name: MinorTick_01
+  m_Name: Img_MinorTick_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5470,7 +5318,7 @@ GameObject:
   - component: {fileID: 4526743633364363978}
   - component: {fileID: 6661476575098164234}
   m_Layer: 5
-  m_Name: Right
+  m_Name: Img_DamageRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5545,7 +5393,7 @@ GameObject:
   - component: {fileID: 8799222822620733941}
   - component: {fileID: 2246207281851656339}
   m_Layer: 5
-  m_Name: MinorTick_13
+  m_Name: Img_MinorTick_13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5620,7 +5468,7 @@ GameObject:
   - component: {fileID: 1122920401595125449}
   - component: {fileID: 4220916053259181216}
   m_Layer: 5
-  m_Name: MajorTick_00
+  m_Name: Img_MajorTick_00
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5695,7 +5543,7 @@ GameObject:
   - component: {fileID: 7497446060533354479}
   - component: {fileID: 3112696988260810480}
   m_Layer: 5
-  m_Name: MinorTick_07
+  m_Name: Img_MinorTick_07
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5770,7 +5618,7 @@ GameObject:
   - component: {fileID: 3812981270274298821}
   - component: {fileID: 3119327207500340911}
   m_Layer: 5
-  m_Name: WeaponIcon
+  m_Name: Img_Weapon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5845,7 +5693,7 @@ GameObject:
   - component: {fileID: 8097765563461542256}
   - component: {fileID: 4619433309706273668}
   m_Layer: 5
-  m_Name: MinorTick_05
+  m_Name: Img_MinorTick_05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5921,7 +5769,7 @@ GameObject:
   - component: {fileID: 9118607628183072843}
   - component: {fileID: 8717853185948805852}
   m_Layer: 5
-  m_Name: ArmorValue
+  m_Name: Txt_Armor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5943,7 +5791,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 184, y: 24}
+  m_AnchoredPosition: {x: 178, y: 24}
   m_SizeDelta: {x: 162, y: 18}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &6804169650130676767
@@ -5984,7 +5832,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5997,7 +5845,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6071,7 +5919,7 @@ GameObject:
   - component: {fileID: 5275903982167330226}
   - component: {fileID: 1741737570732927543}
   m_Layer: 5
-  m_Name: MajorTick_12
+  m_Name: Img_MajorTick_12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6147,7 +5995,7 @@ GameObject:
   - component: {fileID: 6002165596528577923}
   - component: {fileID: 1740235603899314084}
   m_Layer: 5
-  m_Name: Reserve
+  m_Name: Txt_Reserve
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6210,7 +6058,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6223,7 +6071,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6298,7 +6146,7 @@ GameObject:
   - component: {fileID: 6490292048475536423}
   - component: {fileID: 2721848424481851884}
   m_Layer: 5
-  m_Name: Heading
+  m_Name: Txt_Heading
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6361,7 +6209,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4282232044
   m_fontColor: {r: 0.9254902, g: 0.6745098, b: 0.23921569, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6374,7 +6222,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6448,7 +6296,7 @@ GameObject:
   - component: {fileID: 4392188445602258415}
   - component: {fileID: 8239644846391625769}
   m_Layer: 5
-  m_Name: MinorTick_23
+  m_Name: Img_MinorTick_23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6524,7 +6372,7 @@ GameObject:
   - component: {fileID: 5216422948744776108}
   - component: {fileID: 6421110533028275189}
   m_Layer: 5
-  m_Name: VitalLabel
+  m_Name: Txt_VitalLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6546,7 +6394,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 16, y: -2}
+  m_AnchoredPosition: {x: 22, y: -3}
   m_SizeDelta: {x: 220, y: 16}
   m_Pivot: {x: 0, y: 1}
 --- !u!222 &5829477841343465724
@@ -6587,7 +6435,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6600,7 +6448,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6675,7 +6523,7 @@ GameObject:
   - component: {fileID: 5347194472864493561}
   - component: {fileID: 504026529933195858}
   m_Layer: 5
-  m_Name: Label_NW
+  m_Name: Txt_Cardinal_NW
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6738,7 +6586,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6751,7 +6599,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -6825,7 +6673,7 @@ GameObject:
   - component: {fileID: 2959427391751699920}
   - component: {fileID: 553143562229893072}
   m_Layer: 5
-  m_Name: Accent
+  m_Name: Img_InteractionAccent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6900,7 +6748,7 @@ GameObject:
   - component: {fileID: 8538652876777492852}
   - component: {fileID: 4047775012381869824}
   m_Layer: 5
-  m_Name: Track
+  m_Name: Img_HealthFrame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6946,14 +6794,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.05882353, g: 0.07058824, b: 0.05882353, a: 0.8039216}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.96}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: 5b3584827f0bc6f42b9c20cab2abec91, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6973,7 +6821,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8528802005067782575}
   m_Layer: 5
-  m_Name: TopCompass
+  m_Name: Panel_Compass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7014,7 +6862,7 @@ GameObject:
   - component: {fileID: 9044174865629021190}
   - component: {fileID: 1338791612149962490}
   m_Layer: 5
-  m_Name: Background
+  m_Name: Img_MapInfoBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7089,7 +6937,7 @@ GameObject:
   - component: {fileID: 7539147875750302114}
   - component: {fileID: 5720328070498303195}
   m_Layer: 5
-  m_Name: Fill
+  m_Name: Img_HealthFill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7112,7 +6960,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -10, y: -8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7539147875750302114
 CanvasRenderer:
@@ -7135,14 +6983,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.87058824, g: 0.9019608, b: 0.8235294, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 21300000, guid: f8e9646759f5f0e4985c1dd2b46ad316, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7165,7 +7013,7 @@ GameObject:
   - component: {fileID: 4674679430181718928}
   - component: {fileID: 2060832615386485137}
   m_Layer: 5
-  m_Name: FireMode
+  m_Name: Txt_FireMode
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7228,7 +7076,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4282232044
   m_fontColor: {r: 0.9254902, g: 0.6745098, b: 0.23921569, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7241,7 +7089,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -7313,7 +7161,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5616474606536922067}
   m_Layer: 5
-  m_Name: AmmoRow
+  m_Name: Panel_Ammo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7353,7 +7201,7 @@ GameObject:
   - component: {fileID: 3094566597492221987}
   - component: {fileID: 4626165619398194856}
   m_Layer: 5
-  m_Name: Magazine
+  m_Name: Txt_Magazine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7416,7 +7264,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4292602606
   m_fontColor: {r: 0.93333334, g: 0.91764706, b: 0.85882354, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7429,7 +7277,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -7504,7 +7352,7 @@ GameObject:
   - component: {fileID: 536810031400712570}
   - component: {fileID: 2046729596097292130}
   m_Layer: 5
-  m_Name: MapStatus
+  m_Name: Txt_MapStatus
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7567,7 +7415,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4288786869
   m_fontColor: {r: 0.70980394, g: 0.69411767, b: 0.6313726, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -7580,7 +7428,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -7642,81 +7490,6 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 0.7058824}
   m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
---- !u!1 &8397693324330532792
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 4598166205530883329}
-  - component: {fileID: 7113922688989599534}
-  - component: {fileID: 6116147668800228278}
-  m_Layer: 5
-  m_Name: PanelWash
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &4598166205530883329
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8397693324330532792}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 5225265415918071917}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 6}
-  m_SizeDelta: {x: 368, y: 138}
-  m_Pivot: {x: 1, y: 0}
---- !u!222 &7113922688989599534
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8397693324330532792}
-  m_CullTransparentMesh: 1
---- !u!114 &6116147668800228278
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8397693324330532792}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 0.015686275, g: 0.023529412, b: 0.019607844, a: 0.22745098}
-  m_RaycastTarget: 0
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &8589714159697409377
 GameObject:
   m_ObjectHideFlags: 0
@@ -7729,7 +7502,7 @@ GameObject:
   - component: {fileID: 3601212734531857285}
   - component: {fileID: 176285276923590989}
   m_Layer: 5
-  m_Name: AmmoRule
+  m_Name: Img_AmmoSeparator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7803,7 +7576,7 @@ GameObject:
   - component: {fileID: 1105891529597113022}
   - component: {fileID: 5059146525496289964}
   m_Layer: 5
-  m_Name: DamageIndicator
+  m_Name: Panel_DamageIndicator
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7855,7 +7628,7 @@ GameObject:
   - component: {fileID: 3328705166093525184}
   - component: {fileID: 7190900057501047901}
   m_Layer: 5
-  m_Name: BottomRight
+  m_Name: Img_HitBottomRight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7945,7 +7718,7 @@ GameObject:
   - component: {fileID: 5858652989850436032}
   - component: {fileID: 9049564136510149711}
   m_Layer: 5
-  m_Name: MinorTick_17
+  m_Name: Img_MinorTick_17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8020,7 +7793,7 @@ GameObject:
   - component: {fileID: 3660917284849852277}
   - component: {fileID: 8271410473994568161}
   m_Layer: 5
-  m_Name: MajorTick_03
+  m_Name: Img_MajorTick_03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8093,7 +7866,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4927016215195476631}
   m_Layer: 5
-  m_Name: SecondaryStatus
+  m_Name: Panel_SecondaryStatus
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8117,8 +7890,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 16, y: 10}
-  m_SizeDelta: {x: 340, y: 26}
+  m_AnchoredPosition: {x: 22, y: 8}
+  m_SizeDelta: {x: 340, y: 27}
   m_Pivot: {x: 0, y: 0}
 --- !u!1 &8870923923510324050
 GameObject:
@@ -8132,7 +7905,7 @@ GameObject:
   - component: {fileID: 4236115105448122958}
   - component: {fileID: 4443765506173749776}
   m_Layer: 5
-  m_Name: MinorTick_02
+  m_Name: Img_MinorTick_02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8207,7 +7980,7 @@ GameObject:
   - component: {fileID: 2450432238038046140}
   - component: {fileID: 7598151905606451999}
   m_Layer: 5
-  m_Name: Rule
+  m_Name: Img_StatusAccent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8229,8 +8002,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 9}
-  m_SizeDelta: {x: 3, y: 108}
+  m_AnchoredPosition: {x: 10, y: 13}
+  m_SizeDelta: {x: 3, y: 100}
   m_Pivot: {x: 0, y: 0}
 --- !u!222 &2450432238038046140
 CanvasRenderer:
@@ -8282,7 +8055,7 @@ GameObject:
   - component: {fileID: 8621146323917850042}
   - component: {fileID: 2690528364208762793}
   m_Layer: 5
-  m_Name: CompassWash
+  m_Name: Img_CompassBackdrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8338,6 +8111,81 @@ MonoBehaviour:
   m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
   m_Type: 0
   m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &9054160038117699109
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3530994299050573414}
+  - component: {fileID: 2958828497718015509}
+  - component: {fileID: 2348983945513397128}
+  m_Layer: 5
+  m_Name: Img_WeaponBackground
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &3530994299050573414
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9054160038117699109}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5225265415918071917}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -4, y: -2}
+  m_SizeDelta: {x: 286, y: 88}
+  m_Pivot: {x: 1, y: 1}
+--- !u!222 &2958828497718015509
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9054160038117699109}
+  m_CullTransparentMesh: 1
+--- !u!114 &2348983945513397128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9054160038117699109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.2, g: 0.38, b: 0.39, a: 0.74}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 9b2d642099a6a3a439effc8c1806c332, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

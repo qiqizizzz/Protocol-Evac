@@ -18,26 +18,26 @@ namespace UI.Combat
 {
     public sealed class UICombatHUD : UIBase
     {
-        private const string CROSSHAIR_PATH = "Crosshair";
-        private const string CROSSHAIR_TOP_PATH = "Crosshair/Top";
-        private const string CROSSHAIR_BOTTOM_PATH = "Crosshair/Bottom";
-        private const string CROSSHAIR_LEFT_PATH = "Crosshair/Left";
-        private const string CROSSHAIR_RIGHT_PATH = "Crosshair/Right";
-        private const string CROSSHAIR_CENTER_PATH = "Crosshair/CenterDot";
-        private const string HIT_MARKER_PATH = "HitMarker";
-        private const string DAMAGE_INDICATOR_PATH = "DamageIndicator";
-        private const string INTERACTION_HINT_TEXT_PATH = "InteractionHint/Text";
-        private const string HEALTH_FILL_PATH = "BottomLeft/HealthBar/Fill";
-        private const string HEALTH_VALUE_PATH = "BottomLeft/HealthRow/HealthValue";
-        private const string ARMOR_VALUE_PATH = "BottomLeft/HealthRow/ArmorValue";
-        private const string STAMINA_FILL_PATH = "BottomLeft/SecondaryStatus/StaminaBar/Fill";
-        private const string STANCE_VALUE_PATH = "BottomLeft/StanceValue";
-        private const string WEAPON_NAME_PATH = "BottomRight/WeaponName";
-        private const string WEAPON_ICON_PATH = "BottomRight/WeaponIcon";
-        private const string MAGAZINE_VALUE_PATH = "BottomRight/AmmoRow/Magazine";
-        private const string RESERVE_VALUE_PATH = "BottomRight/AmmoRow/Reserve";
-        private const string FIRE_MODE_VALUE_PATH = "BottomRight/FireMode";
-        private const string HEADING_VALUE_PATH = "TopCompass/Heading";
+        private const string CROSSHAIR_PATH = "Panel_Crosshair";
+        private const string CROSSHAIR_TOP_PATH = "Panel_Crosshair/Img_CrosshairTop";
+        private const string CROSSHAIR_BOTTOM_PATH = "Panel_Crosshair/Img_CrosshairBottom";
+        private const string CROSSHAIR_LEFT_PATH = "Panel_Crosshair/Img_CrosshairLeft";
+        private const string CROSSHAIR_RIGHT_PATH = "Panel_Crosshair/Img_CrosshairRight";
+        private const string CROSSHAIR_CENTER_PATH = "Panel_Crosshair/Img_CrosshairCenter";
+        private const string HIT_MARKER_PATH = "Panel_HitMarker";
+        private const string DAMAGE_INDICATOR_PATH = "Panel_DamageIndicator";
+        private const string INTERACTION_HINT_TEXT_PATH = "Panel_InteractionHint/Txt_Interaction";
+        private const string HEALTH_FILL_PATH = "Panel_Status/Panel_HealthBar/Img_HealthFill";
+        private const string HEALTH_VALUE_PATH = "Panel_Status/Panel_Health/Txt_Health";
+        private const string ARMOR_VALUE_PATH = "Panel_Status/Panel_Health/Txt_Armor";
+        private const string STAMINA_FILL_PATH = "Panel_Status/Panel_SecondaryStatus/Panel_StaminaBar/Img_StaminaFill";
+        private const string STANCE_VALUE_PATH = "Panel_Status/Txt_Stance";
+        private const string WEAPON_NAME_PATH = "Panel_Weapon/Txt_WeaponName";
+        private const string WEAPON_ICON_PATH = "Panel_Weapon/Img_Weapon";
+        private const string MAGAZINE_VALUE_PATH = "Panel_Weapon/Panel_Ammo/Txt_Magazine";
+        private const string RESERVE_VALUE_PATH = "Panel_Weapon/Panel_Ammo/Txt_Reserve";
+        private const string FIRE_MODE_VALUE_PATH = "Panel_Weapon/Txt_FireMode";
+        private const string HEADING_VALUE_PATH = "Panel_Compass/Txt_Heading";
         private const float INTERACTION_HINT_DURATION = 1.25f;
         private const float HIT_MARKER_DURATION = 0.14f;
         private const float DAMAGE_INDICATOR_DURATION = 0.45f;
@@ -78,8 +78,8 @@ namespace UI.Combat
         [SerializeField] private Color CrosshairFocusColor = new Color(0.94f, 0.67f, 0.28f, 1f);
 
         [Header("状态")]
-        [SerializeField] private Color HealthColor = new Color(0.82f, 0.81f, 0.74f, 1f);
-        [SerializeField] private Color HealthCriticalColor = new Color(0.82f, 0.31f, 0.24f, 1f);
+        [SerializeField] private Color HealthColor = Color.white;
+        [SerializeField] private Color HealthCriticalColor = new Color(1f, 0.38f, 0.32f, 1f);
         [SerializeField] private Color AmmoColor = new Color(0.92f, 0.90f, 0.83f, 1f);
         [SerializeField] private Color AmmoWarningColor = new Color(0.94f, 0.67f, 0.28f, 1f);
 
